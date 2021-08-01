@@ -1,1 +1,1 @@
-[Database Schema](Your Wild Fantasy.pdf)
+[DataBase GraphiicleSchema](https://github.com/jasole1983/yourwildestfantasy/blob/main/wikifiles/Your%20Wild%20Fantasy.pdf)
